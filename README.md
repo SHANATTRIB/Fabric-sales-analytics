@@ -169,12 +169,12 @@ Direct Lake model `sm_sales_analytics` over the Gold tables.
 ### 1. Sales Overview
 Headline measures, monthly trend, top customers, status and region.
 
-![Page 1: Sales Overview] https://github.com/SHANATTRIB/Fabric-sales-analytics/blob/main/Page%201%20Sales%20Overview.png
+![Page 1: Sales Overview] Page 1 Sales Overview.png
 
 ### 2. Sales Reps and Targets
 Won value against target by year, month, branch and rep.
 
-![Page 2: Sales Reps and Targets] https://github.com/SHANATTRIB/Fabric-sales-analytics/blob/main/Page-2%20Sales%20Reps%20and%20Targets.png
+![Page 2: Sales Reps and Targets] Page-2 Sales Reps and Targets.png
 
 ### 3. Products and Customers
 Product categories, customer segments and payment status.
