@@ -48,7 +48,7 @@ CSV files -> Bronze (raw) -> Silver (cleaned) -> Gold (star schema) -> Semantic 
 | Semantic model | `sm_sales_analytics` (Direct Lake) |
 | Report | `rpt_sales_analytics` |
 
-![Pipeline run](pipeline_run.png)
+![Pipeline run](Pipeline_run.png)
 
 ### What each layer does
 
@@ -169,17 +169,17 @@ Direct Lake model `sm_sales_analytics` over the Gold tables.
 ### 1. Sales Overview
 Headline measures, monthly trend, top customers, status and region.
 
-![Page 1: Sales Overview](page1_sales_overview.png)
+![Page 1: Sales Overview](Page1_Sales_Overview.png)
 
 ### 2. Sales Reps and Targets
 Won value against target by year, month, branch and rep.
 
-![Page 2: Sales Reps and Targets](page2_reps_targets.png)
+![Page 2: Sales Reps and Targets](Page-2_Sales_Reps_Targets.png)
 
 ### 3. Products and Customers
 Product categories, customer segments and payment status.
 
-![Page 3: Products and Customers](page3_products_customers.png)
+![Page 3: Products and Customers](Page-3_Products_Customers.png)
 
 ## Key results
 
