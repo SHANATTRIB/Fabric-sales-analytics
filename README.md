@@ -48,7 +48,7 @@ CSV files -> Bronze (raw) -> Silver (cleaned) -> Gold (star schema) -> Semantic 
 | Semantic model | `sm_sales_analytics` (Direct Lake) |
 | Report | `rpt_sales_analytics` |
 
-![Pipeline run](pipeline_run.png)
+![Pipeline run](Pipeline_run.png)
 
 ### What each layer does
 
