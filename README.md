@@ -179,7 +179,7 @@ Won value against target by year, month, branch and rep.
 ### 3. Products and Customers
 Product categories, customer segments and payment status.
 
-![Page 3: Products and Customers](page3_products_customers.png)
+![Page 3: Products and Customers] https://github.com/SHANATTRIB/Fabric-sales-analytics/blob/main/Page-3%20Product%20and%20Customers.png
 
 ## Key results
 
