@@ -174,7 +174,7 @@ Headline measures, monthly trend, top customers, status and region.
 ### 2. Sales Reps and Targets
 Won value against target by year, month, branch and rep.
 
-![Page 2: Sales Reps and Targets](page2_reps_targets.png)
+![Page 2: Sales Reps and Targets] https://github.com/SHANATTRIB/Fabric-sales-analytics/blob/main/Page-2%20Sales%20Reps%20and%20Targets.png
 
 ### 3. Products and Customers
 Product categories, customer segments and payment status.
