@@ -179,7 +179,7 @@ Won value against target by year, month, branch and rep.
 ### 3. Products and Customers
 Product categories, customer segments and payment status.
 
-![Page 3: Products and Customers](Page-3_Products_Customers.png)
+![Page 3: Products and Customers](Page-3_Product_and_Customers.png)
 
 ## Key results
 
